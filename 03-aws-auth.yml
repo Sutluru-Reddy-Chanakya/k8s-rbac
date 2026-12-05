@@ -3,6 +3,10 @@
 # reopened with the relevant failures.
 #
 apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: aws-auth
+  namespace: kube-system
 data:
   mapRoles: |
     - groups:
@@ -10,7 +14,6 @@ data:
       - system:nodes
       rolearn: arn:aws:iam::111122223333:role/my-role
       username: system:node:{{EC2PrivateDNSName}}
-  kind: ConfigMap
   mapUsers: |
     - groups:
       - read-pods
