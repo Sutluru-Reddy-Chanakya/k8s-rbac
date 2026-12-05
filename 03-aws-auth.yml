@@ -17,6 +17,6 @@ data:
       username: chanti
    
 kind: ConfigMap
-Metadata:
+metadata:
   name: aws-auth
   namespace: kube-system
