@@ -11,11 +11,7 @@ data:
       - roboshop-trainee
       userarn: arn:aws:iam::663844207075:user/chanakya
       username: chanakya
-    - groups:
-      - roboshop-admin
-      userarn: arn:aws:iam::663844207075:user/chanti
-      username: chanti
-   
+  
 kind: ConfigMap
 metadata:
   name: aws-auth
