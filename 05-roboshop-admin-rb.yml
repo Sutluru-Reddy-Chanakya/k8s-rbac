@@ -14,15 +14,16 @@ roleRef:
   apiGroup: rbac.authorization.k8s.io
 
 
-# ---
-# apiVersion: rbac.authorization.k8s.io/v1
-# kind: ClusterRole
-# metadata:
-#   name: roboshop-cluster-admin
-# rules:
-# - apiGroups: ["*"]
-#   resources: ["persistentvolumeclaims", "persistentvolumes", "pods", "services", "deployments", "replicasets", "configmaps", "secrets"]
-#   verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
-# - apiGroups: ["apps"]
-#   resources: ["deployments", "replicasets", "statefulsets", "daemonsets"]
-#   verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding 
+metadata:
+  name: roboshop-admin-cluster-binding
+subjects:
+- kind: User
+  name: chanti
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: roboshop-cluster-admin
+  apiGroup: rbac.authorization.k8s.io
