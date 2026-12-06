@@ -21,6 +21,6 @@ metadata:
   creationTimestamp: "2026-12-06T05:31:53Z"
   name: aws-auth
   namespace: kube-system
-  resourceVersion: "1393"
+
   uid: 1142932f-9db9-4d7e-a65f-f0ad2b80faf4
 
