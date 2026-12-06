@@ -16,6 +16,14 @@ data:
       - roboshop-admin-role
       userarn: arn:aws:iam::663844207075:user/chanti
       username: chanti
+    - groups:
+      - roboshop-trainee
+      userarn: arn:aws:iam::663844207075:user/josh
+      username: josh
+    - groups:
+      - roboshop-trainee
+      userarn: arn:aws:iam::663844207075:user/roboshop-umesh
+      username: umesh
 kind: ConfigMap
 metadata:
   creationTimestamp: "2026-12-06T05:31:53Z"
